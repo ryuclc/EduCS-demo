@@ -17,10 +17,10 @@
         "Paper example · Fig. 2b",
         "Spelling",
         "IPA",
-        "English dialogue",
+        "Quoted English examples",
         "Punctuation"
       ],
-      "note": "Listen for U R E, the complete word sure, and the separately demonstrated /ʊə/ and /ʃ/. Letter names and words retain their spelling; the isolated sound demonstrations use IPA.",
+      "note": "The teacher models both the question “May I ride your bike?” and the answer “Sure”. Listen for the letter names U R E, the word sure, and the sounds /ʊə/ and /ʃ/ in isolation.",
       "id": "educs_batch1/Ct696ri5-01-008",
       "audio_url": "assets/audio/corpus/Ct696ri5-01-008.wav",
       "text": "gourd 也可以。嗯，好接下来看到咱们的第三组，第三组是字母组合 U R E，U R E 字母组合也可以发 /ʊə/，看到第一个单词是当然，诶，sure sure。嗯，可以说：“May I ride your bike? 我可以骑一下你的自行车吗？”诶，回答说：“Sure，当然可以呀。”/ʃ/，诶看到吗？/ʃ/",
@@ -160,9 +160,9 @@
       "tags": [
         "Letter names",
         "IPA",
-        "English interaction"
+        "Teacher prompt"
       ],
-      "note": "An English call-and-response prompt repeats the letter Z, then switches to Chinese to introduce the sound /z/.",
+      "note": "The teacher asks “What's the sound of letter Z?” and switches to Chinese to demonstrate /z/.",
       "id": "educs_batch1/g8ta3yOo-03-003",
       "audio_url": "assets/audio/corpus/g8ta3yOo-03-003.wav",
       "text": "Z, Z, it's your turn, Z, Z, very good! What's the sound of letter Z? 字母 Z 发出的声音是 /z/ /z/。",
@@ -249,7 +249,7 @@
         "Sound contrast",
         "Chinese explanation",
         "IPA",
-        "English dialogue",
+        "Quoted English sentence",
         "Punctuation"
       ],
       "note": "The C H explanation contrasts /k/ and /tʃ/ before speech and speak, then gives a Chinese explanation and a complete quoted English sentence.",

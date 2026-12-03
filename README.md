@@ -48,12 +48,12 @@ EduCS-demo/
 
 | Source segment | Speaker label | Duration (s) | What to listen for |
 | --- | --- | ---: | --- |
-| `Ct696ri5-01-008` | `educs_005` | 26.830 | Paper example: U R E, sure, /ʊə/, /ʃ/, quoted English question and answer |
+| `Ct696ri5-01-008` | `educs_005` | 26.830 | Fig. 2b. The teacher spells U R E, says sure, demonstrates /ʊə/ and /ʃ/, and models both the question and its answer. |
 | `Il32ry82-01-000` | `educs_007` | 16.155 | W versus /w/, O R, /ɜː/, D, /d/, word |
 | `5QQSV4jE-00-014` | `educs_009` | 11.725 | Natural Chinese–English switching without IPA |
 | `1M9JPv0u-01-017` | `educs_002` | 16.900 | B E A R D, beard/bread spelling contrast, /ɪə/ |
 | `zZ9KV9TZ-02-004` | `educs_012` | 14.185 | English sentences, O O R and A, /ɔː/ |
-| `g8ta3yOo-03-003` | `educs_006` | 16.020 | Letter Z versus sound /z/, English interaction |
+| `g8ta3yOo-03-003` | `educs_006` | 16.020 | The teacher asks about the sound of Z and demonstrates /z/. |
 | `8ZiIZdFa-00-004` | `educs_019` | 17.910 | Written letters versus initial sounds in the a/an explanation |
 | `tBhZSvI3-00-014` | `educs_021` | 16.525 | /bæ/ + /g/, bag, letter C, quoted pronunciation corrections |
 | `64RvewuQ-03-006` | `educs_008` | 25.255 | C H, /k/ versus /tʃ/, Chinese explanation, quoted English sentence |
