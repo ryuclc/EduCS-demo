@@ -3,11 +3,12 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="EduCS: a Chinese–English educational speech dataset. Explore the corpus, access the data on ModelScope, and follow upcoming audio demonstrations.">
+    <meta name="description" content="Listen to 10 original EduCS recordings from 10 speakers, with full Chinese–English transcripts showing words, letter names, IPA, and punctuation. No ModelScope login is needed for these audio examples.">
     <meta name="theme-color" content="#173f3c">
     <title>EduCS · Chinese–English Educational Speech</title>
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <link rel="stylesheet" href="assets/styles.css">
+    <script src="assets/demo.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -19,9 +20,9 @@
       </a>
       <nav aria-label="Main navigation">
         <a href="#overview">Overview</a>
-        <a href="#demos">Demos</a>
+        <a href="#demos">Recordings</a>
         <a href="#dataset">Dataset</a>
-        <a class="nav-external" href="https://github.com/ryuclc/EduCS-demo" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+        <a class="nav-external" href="https://github.com/ryuclc/EduCS-demo" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new tab)</span></a>
       </nav>
     </header>
 
@@ -33,8 +34,8 @@
           <p class="hero-subtitle">Chinese–English speech.<br>Language learning in context.</p>
           <p class="hero-description">A corpus of teaching speech that brings together Chinese explanations, English expressions, and pronunciation instruction.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="https://modelscope.cn/datasets/ryuclc/EduCS" target="_blank" rel="noopener noreferrer">Dataset on ModelScope <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
-            <a class="text-link" href="#overview">Explore the corpus <span aria-hidden="true">↓</span></a>
+            <a class="button button-primary" href="https://modelscope.cn/datasets/ryuclc/EduCS" target="_blank" rel="noopener noreferrer">Dataset on ModelScope<span class="sr-only"> (opens in a new tab)</span></a>
+            <a class="text-link" href="#demos">Listen to original recordings</a>
           </div>
           <p class="hero-footnote">Batch 1 <span aria-hidden="true">/</span> Parquet <span aria-hidden="true">/</span> CC BY-NC 4.0</p>
         </div>
@@ -54,6 +55,7 @@
             <code>educs_batch1/5QQSV4jE-00-014</code>
           </div>
           <p class="sample-note">Original text, with color added to distinguish languages.</p>
+          <a class="sample-audio-link" href="#sample-natural-switching">Listen to this recording</a>
         </aside>
       </section>
 
@@ -66,7 +68,7 @@
 
       <section class="overview section container" id="overview" aria-labelledby="overview-title">
         <div class="section-intro">
-          <p class="eyebrow">01 / The corpus</p>
+          <p class="eyebrow">The corpus</p>
           <h2 id="overview-title">More than<br>one language.</h2>
         </div>
         <div class="overview-content">
@@ -82,24 +84,182 @@
 
       <section class="demos section container" id="demos" aria-labelledby="demos-title">
         <div class="section-heading">
-          <div><p class="eyebrow">02 / Listen &amp; compare</p><h2 id="demos-title">Audio demonstrations</h2></div>
-          <span class="coming-soon">Coming soon</span>
+          <div><p class="eyebrow">Original teaching recordings</p><h2 id="demos-title">Real corpus recordings</h2></div>
+          <p class="corpus-count">10 recordings · 10 speakers</p>
         </div>
-        <div class="demo-placeholder">
-          <svg class="audio-symbol" viewBox="0 0 64 48" fill="none" aria-hidden="true">
-            <path d="M8 20v8M20 12v24M32 4v40M44 12v24M56 20v8" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
-          </svg>
-          <div>
-            <h3>A space for listening.</h3>
-            <p>Selected audio examples and model comparisons will be added here. This initial page does not yet include playable samples.</p>
+        <p class="corpus-intro">Listen to existing recordings from the training corpus, not synthesized speech. Each player uses an audio file bundled with this page: no ModelScope account or dataset registration is required.</p>
+        <div class="corpus-toolbar">
+          <p>Complete source WAV segments · 24 kHz mono · Verbatim transcripts</p>
+          <div class="playback-tools" hidden>
+            <label for="playback-rate">Playback speed</label>
+            <select id="playback-rate"><option value="0.5">0.5×</option><option value="0.75">0.75×</option><option value="1" selected>1× (original)</option><option value="1.25">1.25×</option></select>
           </div>
         </div>
+        <div class="corpus-grid">
+          <!-- CORPUS_DEMOS:START -->
+          <article class="corpus-card corpus-card-featured" id="sample-paper-example" aria-labelledby="title-paper-example">
+            <div class="corpus-card-heading">
+              <div><p class="corpus-speaker">Speaker <code>educs_005</code></p><h3 id="title-paper-example">Letter sequence, whole words, and isolated sounds</h3></div>
+              <span class="corpus-duration">26.83 s</span>
+            </div>
+            <ul class="corpus-tags" aria-label="Features in this recording"><li>Paper example · Fig. 2b</li><li>Spelling</li><li>IPA</li><li>English dialogue</li><li>Punctuation</li></ul>
+            <audio controls preload="metadata" src="assets/audio/corpus/Ct696ri5-01-008.wav" aria-label="Original recording: Letter sequence, whole words, and isolated sounds" aria-describedby="note-paper-example">Your browser does not support embedded audio. Use the WAV download link below.</audio>
+            <div class="corpus-audio-meta"><span>Source WAV · 24 kHz · mono</span><a href="assets/audio/corpus/Ct696ri5-01-008.wav" download>Download WAV</a></div>
+            <p class="audio-error" role="status" hidden>Audio could not be loaded. Try the WAV download link, or reload this page.</p>
+            <p class="corpus-listen-note" id="note-paper-example">Listen for U R E, the complete word sure, and the separately demonstrated /ʊə/ and /ʃ/. Letter names and words retain their spelling; the isolated sound demonstrations use IPA.</p>
+            <h4>Full training transcript</h4>
+            <ul class="annotation-legend" aria-label="Transcript color legend">
+              <li class="token-english">English words &amp; letters</li>
+              <li class="token-ipa">IPA</li>
+              <li class="token-punctuation">Punctuation</li>
+            </ul>
+            <p class="full-transcript" lang="zh-CN" translate="no" data-sample-id="educs_batch1/Ct696ri5-01-008"><span class="token-english" lang="en">gourd</span> 也可以<span class="token-punctuation">。</span>嗯<span class="token-punctuation">，</span>好接下来看到咱们的第三组<span class="token-punctuation">，</span>第三组是字母组合 <span class="token-english" lang="en">U</span> <span class="token-english" lang="en">R</span> <span class="token-english" lang="en">E</span><span class="token-punctuation">，</span><span class="token-english" lang="en">U</span> <span class="token-english" lang="en">R</span> <span class="token-english" lang="en">E</span> 字母组合也可以发 <span class="token-ipa" translate="no">/ʊə/</span><span class="token-punctuation">，</span>看到第一个单词是当然<span class="token-punctuation">，</span>诶<span class="token-punctuation">，</span><span class="token-english" lang="en">sure</span> <span class="token-english" lang="en">sure</span><span class="token-punctuation">。</span>嗯<span class="token-punctuation">，</span>可以说<span class="token-punctuation">：</span><span class="token-punctuation">“</span><span class="token-english" lang="en">May</span> <span class="token-english" lang="en">I</span> <span class="token-english" lang="en">ride</span> <span class="token-english" lang="en">your</span> <span class="token-english" lang="en">bike</span><span class="token-punctuation">?</span> 我可以骑一下你的自行车吗<span class="token-punctuation">？</span><span class="token-punctuation">”</span>诶<span class="token-punctuation">，</span>回答说<span class="token-punctuation">：</span><span class="token-punctuation">“</span><span class="token-english" lang="en">Sure</span><span class="token-punctuation">，</span>当然可以呀<span class="token-punctuation">。</span><span class="token-punctuation">”</span><span class="token-ipa" translate="no">/ʃ/</span><span class="token-punctuation">，</span>诶看到吗<span class="token-punctuation">？</span><span class="token-ipa" translate="no">/ʃ/</span></p>
+            <p class="corpus-id">Sample ID <code>educs_batch1/Ct696ri5-01-008</code></p>
+          </article>
+
+          <article class="corpus-card" id="sample-letter-names" aria-labelledby="title-letter-names">
+            <div class="corpus-card-heading">
+              <div><p class="corpus-speaker">Speaker <code>educs_007</code></p><h3 id="title-letter-names">Letter names versus isolated sounds</h3></div>
+              <span class="corpus-duration">16.155 s</span>
+            </div>
+            <ul class="corpus-tags" aria-label="Features in this recording"><li>Letter names</li><li>IPA</li><li>Spelling</li><li>Punctuation</li></ul>
+            <audio controls preload="metadata" src="assets/audio/corpus/Il32ry82-01-000.wav" aria-label="Original recording: Letter names versus isolated sounds" aria-describedby="note-letter-names">Your browser does not support embedded audio. Use the WAV download link below.</audio>
+            <div class="corpus-audio-meta"><span>Source WAV · 24 kHz · mono</span><a href="assets/audio/corpus/Il32ry82-01-000.wav" download>Download WAV</a></div>
+            <p class="audio-error" role="status" hidden>Audio could not be loaded. Try the WAV download link, or reload this page.</p>
+            <p class="corpus-listen-note" id="note-letter-names">The transcript distinguishes the repeated letter name W from /w/, then combines an O R explanation, /ɜː/, the letter D, /d/, and the word word.</p>
+            <h4>Full training transcript</h4>
+            <p class="full-transcript" lang="zh-CN" translate="no" data-sample-id="educs_batch1/Il32ry82-01-000"><span class="token-english" lang="en">W</span> <span class="token-english" lang="en">W</span> <span class="token-english" lang="en">W</span> <span class="token-ipa" translate="no">/w/</span> <span class="token-ipa" translate="no">/w/</span> <span class="token-ipa" translate="no">/w/</span><span class="token-punctuation">，</span><span class="token-english" lang="en">O</span> <span class="token-english" lang="en">R</span> 如果出现在 <span class="token-ipa" translate="no">/w/</span> 音的后面<span class="token-punctuation">，</span>经常发 <span class="token-ipa" translate="no">/ɜː/</span> 的声音<span class="token-punctuation">，</span><span class="token-punctuation">“</span>我后<span class="token-punctuation">”</span>总是很<span class="token-punctuation">“</span>饿<span class="token-punctuation">”</span>对吧<span class="token-punctuation">？</span>字母 <span class="token-english" lang="en">D</span> 就发 <span class="token-ipa" translate="no">/d/</span> <span class="token-ipa" translate="no">/d/</span> <span class="token-ipa" translate="no">/d/</span><span class="token-punctuation">，</span>这个单词读 <span class="token-english" lang="en">word</span><span class="token-punctuation">，</span><span class="token-english" lang="en">word</span><span class="token-punctuation">。</span></p>
+            <p class="corpus-id">Sample ID <code>educs_batch1/Il32ry82-01-000</code></p>
+          </article>
+
+          <article class="corpus-card" id="sample-natural-switching" aria-labelledby="title-natural-switching">
+            <div class="corpus-card-heading">
+              <div><p class="corpus-speaker">Speaker <code>educs_009</code></p><h3 id="title-natural-switching">Natural Chinese–English code-switching</h3></div>
+              <span class="corpus-duration">11.725 s</span>
+            </div>
+            <ul class="corpus-tags" aria-label="Features in this recording"><li>Natural code-switching</li><li>English questions</li><li>No IPA</li></ul>
+            <audio controls preload="metadata" src="assets/audio/corpus/5QQSV4jE-00-014.wav" aria-label="Original recording: Natural Chinese–English code-switching" aria-describedby="note-natural-switching">Your browser does not support embedded audio. Use the WAV download link below.</audio>
+            <div class="corpus-audio-meta"><span>Source WAV · 24 kHz · mono</span><a href="assets/audio/corpus/5QQSV4jE-00-014.wav" download>Download WAV</a></div>
+            <p class="audio-error" role="status" hidden>Audio could not be loaded. Try the WAV download link, or reload this page.</p>
+            <p class="corpus-listen-note" id="note-natural-switching">English questions surround a Chinese explanation of the time. The transcript contains no IPA: ordinary English words are not automatically converted to phonetic notation.</p>
+            <h4>Full training transcript</h4>
+            <p class="full-transcript" lang="zh-CN" translate="no" data-sample-id="educs_batch1/5QQSV4jE-00-014"><span class="token-english" lang="en">eleven</span><span class="token-punctuation">,</span> <span class="token-english" lang="en">right</span><span class="token-punctuation">?</span> <span class="token-english" lang="en">And</span> <span class="token-english" lang="en">what</span> <span class="token-english" lang="en">about</span> <span class="token-english" lang="en">B</span><span class="token-punctuation">?</span> <span class="token-english" lang="en">You</span> <span class="token-english" lang="en">see</span> <span class="token-english" lang="en">here</span><span class="token-punctuation">,</span> <span class="token-english" lang="en">B</span><span class="token-punctuation">,</span> 诶这是三点半对不对<span class="token-punctuation">？</span><span class="token-english" lang="en">So</span><span class="token-punctuation">,</span> <span class="token-english" lang="en">we</span> <span class="token-english" lang="en">can</span> <span class="token-english" lang="en">say</span> <span class="token-english" lang="en">half</span> <span class="token-english" lang="en">past</span> <span class="token-english" lang="en">three</span><span class="token-punctuation">,</span> <span class="token-english" lang="en">right</span><span class="token-punctuation">?</span></p>
+            <p class="corpus-id">Sample ID <code>educs_batch1/5QQSV4jE-00-014</code></p>
+          </article>
+
+          <article class="corpus-card" id="sample-spelling-contrast" aria-labelledby="title-spelling-contrast">
+            <div class="corpus-card-heading">
+              <div><p class="corpus-speaker">Speaker <code>educs_002</code></p><h3 id="title-spelling-contrast">Spelling contrast: beard and bread</h3></div>
+              <span class="corpus-duration">16.9 s</span>
+            </div>
+            <ul class="corpus-tags" aria-label="Features in this recording"><li>Spelling</li><li>IPA</li><li>English instruction</li></ul>
+            <audio controls preload="metadata" src="assets/audio/corpus/1M9JPv0u-01-017.wav" aria-label="Original recording: Spelling contrast: beard and bread" aria-describedby="note-spelling-contrast">Your browser does not support embedded audio. Use the WAV download link below.</audio>
+            <div class="corpus-audio-meta"><span>Source WAV · 24 kHz · mono</span><a href="assets/audio/corpus/1M9JPv0u-01-017.wav" download>Download WAV</a></div>
+            <p class="audio-error" role="status" hidden>Audio could not be loaded. Try the WAV download link, or reload this page.</p>
+            <p class="corpus-listen-note" id="note-spelling-contrast">A separate /ɪə/ demonstration is followed by B E A R D, a beard/bread spelling contrast, and the instruction “Pay attention to the spellings.”</p>
+            <h4>Full training transcript</h4>
+            <p class="full-transcript" lang="zh-CN" translate="no" data-sample-id="educs_batch1/1M9JPv0u-01-017"><span class="token-ipa" translate="no">/ɪə/</span><span class="token-punctuation">，</span><span class="token-ipa" translate="no">/ɪə/</span><span class="token-punctuation">，</span><span class="token-english" lang="en">Beard</span><span class="token-punctuation">，</span>所以它拼写的时候呢<span class="token-punctuation">，</span><span class="token-english" lang="en">B</span> <span class="token-english" lang="en">E</span> <span class="token-english" lang="en">A</span> <span class="token-english" lang="en">R</span> <span class="token-english" lang="en">D</span><span class="token-punctuation">，</span><span class="token-english" lang="en">Beard</span><span class="token-punctuation">，</span>一定要和我们这个 <span class="token-english" lang="en">Bread</span><span class="token-punctuation">，</span>面包<span class="token-punctuation">，</span>做一个区分哦<span class="token-punctuation">，</span>虽然它们的字母组合是一样的<span class="token-punctuation">，</span>但是它们的拼写顺序可是完全不同的<span class="token-punctuation">。</span><span class="token-english" lang="en">Pay</span> <span class="token-english" lang="en">attention</span> <span class="token-english" lang="en">to</span> <span class="token-english" lang="en">the</span> <span class="token-english" lang="en">spellings</span><span class="token-punctuation">.</span></p>
+            <p class="corpus-id">Sample ID <code>educs_batch1/1M9JPv0u-01-017</code></p>
+          </article>
+
+          <article class="corpus-card" id="sample-long-vowels" aria-labelledby="title-long-vowels">
+            <div class="corpus-card-heading">
+              <div><p class="corpus-speaker">Speaker <code>educs_012</code></p><h3 id="title-long-vowels">Long vowels inside sentence examples</h3></div>
+              <span class="corpus-duration">14.185 s</span>
+            </div>
+            <ul class="corpus-tags" aria-label="Features in this recording"><li>English sentences</li><li>Letter sequences</li><li>IPA</li></ul>
+            <audio controls preload="metadata" src="assets/audio/corpus/zZ9KV9TZ-02-004.wav" aria-label="Original recording: Long vowels inside sentence examples" aria-describedby="note-long-vowels">Your browser does not support embedded audio. Use the WAV download link below.</audio>
+            <div class="corpus-audio-meta"><span>Source WAV · 24 kHz · mono</span><a href="assets/audio/corpus/zZ9KV9TZ-02-004.wav" download>Download WAV</a></div>
+            <p class="audio-error" role="status" hidden>Audio could not be loaded. Try the WAV download link, or reload this page.</p>
+            <p class="corpus-listen-note" id="note-long-vowels">“I’m at the door” and “Mom is making a call” are kept as words. The separate pronunciation explanations use /ɔː/ and refer to O O R and A.</p>
+            <h4>Full training transcript</h4>
+            <p class="full-transcript" lang="zh-CN" translate="no" data-sample-id="educs_batch1/zZ9KV9TZ-02-004"><span class="token-english" lang="en">I&#x27;m</span> <span class="token-english" lang="en">at</span> <span class="token-english" lang="en">the</span> <span class="token-english" lang="en">door</span><span class="token-punctuation">，</span>对不对<span class="token-punctuation">？</span>好<span class="token-punctuation">，</span><span class="token-english" lang="en">door</span><span class="token-punctuation">，</span><span class="token-english" lang="en">O</span> <span class="token-english" lang="en">O</span> <span class="token-english" lang="en">R</span>也是发长元音<span class="token-ipa" translate="no">/ɔː/</span>的音<span class="token-punctuation">。</span>好<span class="token-punctuation">，</span><span class="token-english" lang="en">Mom</span> <span class="token-english" lang="en">is</span> <span class="token-english" lang="en">making</span> <span class="token-english" lang="en">a</span> <span class="token-english" lang="en">call</span><span class="token-punctuation">.</span> 那么字母<span class="token-english" lang="en">A</span>有的时候也会发<span class="token-ipa" translate="no">/ɔː/</span>的音<span class="token-punctuation">。</span></p>
+            <p class="corpus-id">Sample ID <code>educs_batch1/zZ9KV9TZ-02-004</code></p>
+          </article>
+
+          <article class="corpus-card" id="sample-letter-z" aria-labelledby="title-letter-z">
+            <div class="corpus-card-heading">
+              <div><p class="corpus-speaker">Speaker <code>educs_006</code></p><h3 id="title-letter-z">A letter name and its sound: Z</h3></div>
+              <span class="corpus-duration">16.02 s</span>
+            </div>
+            <ul class="corpus-tags" aria-label="Features in this recording"><li>Letter names</li><li>IPA</li><li>English interaction</li></ul>
+            <audio controls preload="metadata" src="assets/audio/corpus/g8ta3yOo-03-003.wav" aria-label="Original recording: A letter name and its sound: Z" aria-describedby="note-letter-z">Your browser does not support embedded audio. Use the WAV download link below.</audio>
+            <div class="corpus-audio-meta"><span>Source WAV · 24 kHz · mono</span><a href="assets/audio/corpus/g8ta3yOo-03-003.wav" download>Download WAV</a></div>
+            <p class="audio-error" role="status" hidden>Audio could not be loaded. Try the WAV download link, or reload this page.</p>
+            <p class="corpus-listen-note" id="note-letter-z">An English call-and-response prompt repeats the letter Z, then switches to Chinese to introduce the sound /z/.</p>
+            <h4>Full training transcript</h4>
+            <p class="full-transcript" lang="zh-CN" translate="no" data-sample-id="educs_batch1/g8ta3yOo-03-003"><span class="token-english" lang="en">Z</span><span class="token-punctuation">,</span> <span class="token-english" lang="en">Z</span><span class="token-punctuation">,</span> <span class="token-english" lang="en">it&#x27;s</span> <span class="token-english" lang="en">your</span> <span class="token-english" lang="en">turn</span><span class="token-punctuation">,</span> <span class="token-english" lang="en">Z</span><span class="token-punctuation">,</span> <span class="token-english" lang="en">Z</span><span class="token-punctuation">,</span> <span class="token-english" lang="en">very</span> <span class="token-english" lang="en">good</span><span class="token-punctuation">!</span> <span class="token-english" lang="en">What&#x27;s</span> <span class="token-english" lang="en">the</span> <span class="token-english" lang="en">sound</span> <span class="token-english" lang="en">of</span> <span class="token-english" lang="en">letter</span> <span class="token-english" lang="en">Z</span><span class="token-punctuation">?</span> 字母 <span class="token-english" lang="en">Z</span> 发出的声音是 <span class="token-ipa" translate="no">/z/</span> <span class="token-ipa" translate="no">/z/</span><span class="token-punctuation">。</span></p>
+            <p class="corpus-id">Sample ID <code>educs_batch1/g8ta3yOo-03-003</code></p>
+          </article>
+
+          <article class="corpus-card" id="sample-letters-and-phonemes" aria-labelledby="title-letters-and-phonemes">
+            <div class="corpus-card-heading">
+              <div><p class="corpus-speaker">Speaker <code>educs_019</code></p><h3 id="title-letters-and-phonemes">Letters, initial sounds, and a / an</h3></div>
+              <span class="corpus-duration">17.91 s</span>
+            </div>
+            <ul class="corpus-tags" aria-label="Features in this recording"><li>Grammar explanation</li><li>English words</li><li>IPA</li><li>Punctuation</li></ul>
+            <audio controls preload="metadata" src="assets/audio/corpus/8ZiIZdFa-00-004.wav" aria-label="Original recording: Letters, initial sounds, and a / an" aria-describedby="note-letters-and-phonemes">Your browser does not support embedded audio. Use the WAV download link below.</audio>
+            <div class="corpus-audio-meta"><span>Source WAV · 24 kHz · mono</span><a href="assets/audio/corpus/8ZiIZdFa-00-004.wav" download>Download WAV</a></div>
+            <p class="audio-error" role="status" hidden>Audio could not be loaded. Try the WAV download link, or reload this page.</p>
+            <p class="corpus-listen-note" id="note-letters-and-phonemes">The teacher contrasts written letters R and A with the initial sounds /r/ and /æ/, using rabbit and apple to explain a and an.</p>
+            <h4>Full training transcript</h4>
+            <p class="full-transcript" lang="zh-CN" translate="no" data-sample-id="educs_batch1/8ZiIZdFa-00-004"><span class="token-english" lang="en">Rabbit</span> 前用 <span class="token-english" lang="en">a</span><span class="token-punctuation">，</span><span class="token-english" lang="en">apple</span> 前用 <span class="token-english" lang="en">an</span><span class="token-punctuation">，</span>不是因为 <span class="token-english" lang="en">R</span> 是辅音字母<span class="token-punctuation">，</span><span class="token-english" lang="en">A</span> 是元音字母<span class="token-punctuation">，</span>而是因为 <span class="token-english" lang="en">rabbit</span> 的开头是 <span class="token-ipa" translate="no">/r/</span><span class="token-punctuation">，</span>是辅音音素<span class="token-punctuation">；</span><span class="token-english" lang="en">apple</span> 开头是 <span class="token-ipa" translate="no">/æ/</span><span class="token-punctuation">，</span>是元音<span class="token-punctuation">。</span>再看 <span class="token-english" lang="en">university</span><span class="token-punctuation">，</span><span class="token-english" lang="en">hour</span><span class="token-punctuation">。</span></p>
+            <p class="corpus-id">Sample ID <code>educs_batch1/8ZiIZdFa-00-004</code></p>
+          </article>
+
+          <article class="corpus-card" id="sample-letter-c" aria-labelledby="title-letter-c">
+            <div class="corpus-card-heading">
+              <div><p class="corpus-speaker">Speaker <code>educs_021</code></p><h3 id="title-letter-c">Sound blending and a letter-name correction</h3></div>
+              <span class="corpus-duration">16.525 s</span>
+            </div>
+            <ul class="corpus-tags" aria-label="Features in this recording"><li>Sound blending</li><li>Letter names</li><li>IPA</li><li>Quotation marks</li></ul>
+            <audio controls preload="metadata" src="assets/audio/corpus/tBhZSvI3-00-014.wav" aria-label="Original recording: Sound blending and a letter-name correction" aria-describedby="note-letter-c">Your browser does not support embedded audio. Use the WAV download link below.</audio>
+            <div class="corpus-audio-meta"><span>Source WAV · 24 kHz · mono</span><a href="assets/audio/corpus/tBhZSvI3-00-014.wav" download>Download WAV</a></div>
+            <p class="audio-error" role="status" hidden>Audio could not be loaded. Try the WAV download link, or reload this page.</p>
+            <p class="corpus-listen-note" id="note-letter-c">A /bæ/ + /g/ explanation leads to bag, followed by a correction of the letter name C. The quoted forms are retained exactly as annotated.</p>
+            <h4>Full training transcript</h4>
+            <p class="full-transcript" lang="zh-CN" translate="no" data-sample-id="educs_batch1/tBhZSvI3-00-014"><span class="token-ipa" translate="no">/bæ/</span><span class="token-punctuation">，</span>然后再加个<span class="token-ipa" translate="no">/g/</span><span class="token-punctuation">，</span><span class="token-english" lang="en">bag</span><span class="token-punctuation">，</span><span class="token-english" lang="en">bag</span><span class="token-punctuation">。</span><span class="token-english" lang="en">OK</span><span class="token-punctuation">，</span>下面请看字母<span class="token-english" lang="en">C</span><span class="token-punctuation">，</span><span class="token-english" lang="en">C</span><span class="token-punctuation">。</span>注意哦<span class="token-punctuation">，</span>不可以读<span class="token-punctuation">“</span><span class="token-english" lang="en">sei</span><span class="token-punctuation">”</span><span class="token-punctuation">、</span><span class="token-punctuation">“</span><span class="token-english" lang="en">say</span><span class="token-punctuation">”</span><span class="token-punctuation">，</span>读作<span class="token-english" lang="en">C</span><span class="token-punctuation">。</span></p>
+            <p class="corpus-id">Sample ID <code>educs_batch1/tBhZSvI3-00-014</code></p>
+          </article>
+
+          <article class="corpus-card" id="sample-speech-example" aria-labelledby="title-speech-example">
+            <div class="corpus-card-heading">
+              <div><p class="corpus-speaker">Speaker <code>educs_008</code></p><h3 id="title-speech-example">A sound contrast followed by a quoted sentence</h3></div>
+              <span class="corpus-duration">25.255 s</span>
+            </div>
+            <ul class="corpus-tags" aria-label="Features in this recording"><li>Sound contrast</li><li>Chinese explanation</li><li>IPA</li><li>English dialogue</li><li>Punctuation</li></ul>
+            <audio controls preload="metadata" src="assets/audio/corpus/64RvewuQ-03-006.wav" aria-label="Original recording: A sound contrast followed by a quoted sentence" aria-describedby="note-speech-example">Your browser does not support embedded audio. Use the WAV download link below.</audio>
+            <div class="corpus-audio-meta"><span>Source WAV · 24 kHz · mono</span><a href="assets/audio/corpus/64RvewuQ-03-006.wav" download>Download WAV</a></div>
+            <p class="audio-error" role="status" hidden>Audio could not be loaded. Try the WAV download link, or reload this page.</p>
+            <p class="corpus-listen-note" id="note-speech-example">The C H explanation contrasts /k/ and /tʃ/ before speech and speak, then gives a Chinese explanation and a complete quoted English sentence.</p>
+            <h4>Full training transcript</h4>
+            <p class="full-transcript" lang="zh-CN" translate="no" data-sample-id="educs_batch1/64RvewuQ-03-006">这个<span class="token-english" lang="en">C</span> <span class="token-english" lang="en">H</span>有时候也会发<span class="token-ipa" translate="no">/k/</span><span class="token-punctuation">，</span>对吧<span class="token-punctuation">？</span>但是这里它不发<span class="token-ipa" translate="no">/k/</span><span class="token-punctuation">，</span>它发<span class="token-ipa" translate="no">/tʃ/</span><span class="token-punctuation">，</span>对吧<span class="token-punctuation">，</span><span class="token-english" lang="en">speech</span><span class="token-punctuation">。</span>同源词啊<span class="token-punctuation">，</span>跟<span class="token-english" lang="en">speak</span>是同源词<span class="token-punctuation">，</span>它表示演说<span class="token-punctuation">、</span>发言的意思<span class="token-punctuation">。</span>哎<span class="token-punctuation">，</span>有的时候这个人啊滔滔不绝的<span class="token-punctuation">，</span>你像美国总统做演讲<span class="token-punctuation">，</span>呀哒哒哒一直叨叨啊<span class="token-punctuation">，</span>说一堆<span class="token-punctuation">，</span>是不是<span class="token-punctuation">？</span>哎<span class="token-punctuation">，</span>就这个道理啊<span class="token-punctuation">。</span>说<span class="token-punctuation">：</span><span class="token-punctuation">“</span>别担心<span class="token-punctuation">，</span>你的演讲很好<span class="token-punctuation">。</span><span class="token-punctuation">”</span><span class="token-punctuation">“</span><span class="token-english" lang="en">Don&#x27;t</span> <span class="token-english" lang="en">worry</span><span class="token-punctuation">,</span> <span class="token-english" lang="en">your</span> <span class="token-english" lang="en">speech</span> <span class="token-english" lang="en">was</span> <span class="token-english" lang="en">fine</span><span class="token-punctuation">.</span><span class="token-punctuation">”</span></p>
+            <p class="corpus-id">Sample ID <code>educs_batch1/64RvewuQ-03-006</code></p>
+          </article>
+
+          <article class="corpus-card" id="sample-reduced-vowels" aria-labelledby="title-reduced-vowels">
+            <div class="corpus-card-heading">
+              <div><p class="corpus-speaker">Speaker <code>educs_004</code></p><h3 id="title-reduced-vowels">Reduced-vowel contrasts in familiar words</h3></div>
+              <span class="corpus-duration">17.67 s</span>
+            </div>
+            <ul class="corpus-tags" aria-label="Features in this recording"><li>Vowel contrast</li><li>English words</li><li>Letter references</li><li>IPA</li></ul>
+            <audio controls preload="metadata" src="assets/audio/corpus/uw8o7BcP-00-006.wav" aria-label="Original recording: Reduced-vowel contrasts in familiar words" aria-describedby="note-reduced-vowels">Your browser does not support embedded audio. Use the WAV download link below.</audio>
+            <div class="corpus-audio-meta"><span>Source WAV · 24 kHz · mono</span><a href="assets/audio/corpus/uw8o7BcP-00-006.wav" download>Download WAV</a></div>
+            <p class="audio-error" role="status" hidden>Audio could not be loaded. Try the WAV download link, or reload this page.</p>
+            <p class="corpus-listen-note" id="note-reduced-vowels">The examples about and family are written as words, while the pronunciation explanation contrasts /ə/ with /æ/ and /ɪ/.</p>
+            <h4>Full training transcript</h4>
+            <p class="full-transcript" lang="zh-CN" translate="no" data-sample-id="educs_batch1/uw8o7BcP-00-006">例如在单词<span class="token-english" lang="en">about</span>里面<span class="token-punctuation">，</span>字母<span class="token-english" lang="en">A</span>的读音是中央元音<span class="token-ipa" translate="no">/ə/</span><span class="token-punctuation">，</span>而不是<span class="token-ipa" translate="no">/æ/</span><span class="token-punctuation">，</span>在单词<span class="token-english" lang="en">family</span>里面<span class="token-punctuation">，</span>字母<span class="token-english" lang="en">I</span>的读音是中央元音<span class="token-ipa" translate="no">/ə/</span><span class="token-punctuation">，</span>而不是<span class="token-ipa" translate="no">/ɪ/</span><span class="token-punctuation">。</span></p>
+            <p class="corpus-id">Sample ID <code>educs_batch1/uw8o7BcP-00-006</code></p>
+          </article>
+          <!-- CORPUS_DEMOS:END -->
+        </div>
+        <p class="corpus-source-note">The audio files are byte-for-byte copies of the dataset’s existing source WAV segments, with no additional trimming, volume normalization, or re-encoding. The color markup does not alter the original transcripts. The downloadable Parquet release separately stores 48 kHz Opus audio. <a href="assets/data/corpus_samples.json" download>Download sample metadata and checksums</a>.</p>
       </section>
 
       <section class="dataset-section container" id="dataset" aria-labelledby="dataset-title">
         <div class="dataset-panel">
           <div class="dataset-copy">
-            <p class="eyebrow">03 / Explore the data</p>
+            <p class="eyebrow">Explore the data</p>
             <h2 id="dataset-title">Start with EduCS.</h2>
             <p>Find the dataset files, schema, and release notes on ModelScope. Access is subject to the repository’s current availability and application requirements.</p>
             <ul class="format-tags" aria-label="Audio and storage format">
@@ -109,7 +269,7 @@
           <div class="dataset-action">
             <span class="repository-label">ModelScope repository</span>
             <code>ryuclc/EduCS</code>
-            <a class="button button-light" href="https://modelscope.cn/datasets/ryuclc/EduCS" target="_blank" rel="noopener noreferrer">Open dataset <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+            <a class="button button-light" href="https://modelscope.cn/datasets/ryuclc/EduCS" target="_blank" rel="noopener noreferrer">Open dataset<span class="sr-only"> (opens in a new tab)</span></a>
           </div>
         </div>
         <p class="license-note"><strong>Dataset license:</strong> <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC 4.0<span class="sr-only"> (opens in a new tab)</span></a>, applicable only to material the project is entitled to license. Copyright in original audio and video remains with the original rights holders. Third-party rights and applicable source terms continue to apply.</p>
@@ -119,7 +279,7 @@
     <footer class="site-footer container">
       <a class="footer-brand" href="#main">EduCS<span aria-hidden="true">.</span></a>
       <p>Chinese–English educational speech</p>
-      <a href="https://github.com/ryuclc/EduCS-demo" target="_blank" rel="noopener noreferrer">Page source <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+      <a href="https://github.com/ryuclc/EduCS-demo" target="_blank" rel="noopener noreferrer">Page source<span class="sr-only"> (opens in a new tab)</span></a>
     </footer>
   </body>
 </html>

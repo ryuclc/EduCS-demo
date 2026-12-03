@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "source_kind": "Existing source WAV segments; not synthetic audio or decoded Parquet audio.",
+  "audio_processing": "Byte-for-byte copies; no additional cutting, concatenation, normalization, resampling, or re-encoding.",
+  "transcript_processing": "Verbatim gemini_checked_text; HTML colors change presentation only.",
+  "speaker_labels": "Stable labels from the supplied EduCS speaker map; no speaker-disjoint evaluation claim.",
+  "recording_count": 10,
+  "speaker_count": 10,
+  "total_duration_seconds": 179.175,
+  "total_file_bytes": 8600840,
+  "samples": [
+    {
+      "slug": "paper-example",
+      "speaker_id": "educs_005",
+      "title": "Letter sequence, whole words, and isolated sounds",
+      "tags": [
+        "Paper example · Fig. 2b",
+        "Spelling",
+        "IPA",
+        "English dialogue",
+        "Punctuation"
+      ],
+      "note": "Listen for U R E, the complete word sure, and the separately demonstrated /ʊə/ and /ʃ/. Letter names and words retain their spelling; the isolated sound demonstrations use IPA.",
+      "id": "educs_batch1/Ct696ri5-01-008",
+      "audio_url": "assets/audio/corpus/Ct696ri5-01-008.wav",
+      "text": "gourd 也可以。嗯，好接下来看到咱们的第三组，第三组是字母组合 U R E，U R E 字母组合也可以发 /ʊə/，看到第一个单词是当然，诶，sure sure。嗯，可以说：“May I ride your bike? 我可以骑一下你的自行车吗？”诶，回答说：“Sure，当然可以呀。”/ʃ/，诶看到吗？/ʃ/",
+      "duration_seconds": 26.83,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width_bytes": 2,
+      "frames": 643920,
+      "file_size_bytes": 1287884,
+      "audio_sha256": "1a1997fa6b1353c0dd2f5baffea6b939c2299ee4645360e7bf0f20ae78a604a5",
+      "text_sha256": "7230b673c8b09c30caf0ace73630e3c996b752fae4a728104ee4cd534fa47af7",
+      "source_wav_relative": "part3_100h/2_wav_24k_sub/Ct696ri5-01-008.wav",
+      "source_manifest_relative": "part3_100h/3_wav_24k_sub_gemini_checked.jsonl",
+      "source_manifest_line": 6962,
+      "ipa_spans": [
+        "/ʊə/",
+        "/ʃ/"
+      ]
+    },
+    {
+      "slug": "letter-names",
+      "speaker_id": "educs_007",
+      "title": "Letter names versus isolated sounds",
+      "tags": [
+        "Letter names",
+        "IPA",
+        "Spelling",
+        "Punctuation"
+      ],
+      "note": "The transcript distinguishes the repeated letter name W from /w/, then combines an O R explanation, /ɜː/, the letter D, /d/, and the word word.",
+      "id": "educs_batch1/Il32ry82-01-000",
+      "audio_url": "assets/audio/corpus/Il32ry82-01-000.wav",
+      "text": "W W W /w/ /w/ /w/，O R 如果出现在 /w/ 音的后面，经常发 /ɜː/ 的声音，“我后”总是很“饿”对吧？字母 D 就发 /d/ /d/ /d/，这个单词读 word，word。",
+      "duration_seconds": 16.154958333333333,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width_bytes": 2,
+      "frames": 387719,
+      "file_size_bytes": 775482,
+      "audio_sha256": "a56812a067ff52dbffcafbdab339efb83150b15ae9a78d8d45a697ce8a6e4875",
+      "text_sha256": "750d1cc2fb95276db53caaa3eaf0cd5e2efcb47c68b0a14d6b2aaa5c880a6f36",
+      "source_wav_relative": "part5_100h/2_wav_24k_sub/Il32ry82-01-000.wav",
+      "source_manifest_relative": "part5_100h/3_wav_24k_sub_gemini_checked.jsonl",
+      "source_manifest_line": 769,
+      "ipa_spans": [
+        "/w/",
+        "/ɜː/",
+        "/d/"
+      ]
+    },
+    {
+      "slug": "natural-switching",
+      "speaker_id": "educs_009",
+      "title": "Natural Chinese–English code-switching",
+      "tags": [
+        "Natural code-switching",
+        "English questions",
+        "No IPA"
+      ],
+      "note": "English questions surround a Chinese explanation of the time. The transcript contains no IPA: ordinary English words are not automatically converted to phonetic notation.",
+      "id": "educs_batch1/5QQSV4jE-00-014",
+      "audio_url": "assets/audio/corpus/5QQSV4jE-00-014.wav",
+      "text": "eleven, right? And what about B? You see here, B, 诶这是三点半对不对？So, we can say half past three, right?",
+      "duration_seconds": 11.725,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width_bytes": 2,
+      "frames": 281400,
+      "file_size_bytes": 562844,
+      "audio_sha256": "6661a6943f1c9ae4ea76c0c924ebb9ab869c46c3cfde3329ee9d436ac8a6b853",
+      "text_sha256": "4479064b13c83b3d74d0bc78d6f6f11c1b4d290ae9fb06298dfc901650e8caaf",
+      "source_wav_relative": "part1_100h/2_wav_24k_sub/5QQSV4jE-00-014.wav",
+      "source_manifest_relative": "part1_100h/3_wav_24k_sub_gemini_checked.jsonl",
+      "source_manifest_line": 9510,
+      "ipa_spans": []
+    },
+    {
+      "slug": "spelling-contrast",
+      "speaker_id": "educs_002",
+      "title": "Spelling contrast: beard and bread",
+      "tags": [
+        "Spelling",
+        "IPA",
+        "English instruction"
+      ],
+      "note": "A separate /ɪə/ demonstration is followed by B E A R D, a beard/bread spelling contrast, and the instruction “Pay attention to the spellings.”",
+      "id": "educs_batch1/1M9JPv0u-01-017",
+      "audio_url": "assets/audio/corpus/1M9JPv0u-01-017.wav",
+      "text": "/ɪə/，/ɪə/，Beard，所以它拼写的时候呢，B E A R D，Beard，一定要和我们这个 Bread，面包，做一个区分哦，虽然它们的字母组合是一样的，但是它们的拼写顺序可是完全不同的。Pay attention to the spellings.",
+      "duration_seconds": 16.9,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width_bytes": 2,
+      "frames": 405600,
+      "file_size_bytes": 811244,
+      "audio_sha256": "0588e27ab1d48b7042e2418fc7f6b3ec3a6a10977e8cf13739ed9eed36636ebd",
+      "text_sha256": "d1bbaff1b5ae95d4208c571fbc3b244e990a5c34db9b5287d1382dac58c02364",
+      "source_wav_relative": "part0_100h/2_wav_24k_sub/1M9JPv0u-01-017.wav",
+      "source_manifest_relative": "part0_100h/3_wav_24k_sub_gemini_checked.jsonl",
+      "source_manifest_line": 6021,
+      "ipa_spans": [
+        "/ɪə/"
+      ]
+    },
+    {
+      "slug": "long-vowels",
+      "speaker_id": "educs_012",
+      "title": "Long vowels inside sentence examples",
+      "tags": [
+        "English sentences",
+        "Letter sequences",
+        "IPA"
+      ],
+      "note": "“I’m at the door” and “Mom is making a call” are kept as words. The separate pronunciation explanations use /ɔː/ and refer to O O R and A.",
+      "id": "educs_batch1/zZ9KV9TZ-02-004",
+      "audio_url": "assets/audio/corpus/zZ9KV9TZ-02-004.wav",
+      "text": "I'm at the door，对不对？好，door，O O R也是发长元音/ɔː/的音。好，Mom is making a call. 那么字母A有的时候也会发/ɔː/的音。",
+      "duration_seconds": 14.185,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width_bytes": 2,
+      "frames": 340440,
+      "file_size_bytes": 680924,
+      "audio_sha256": "c80cb4397419af2f9bd304fd01e99e854b3d79b9ed2cfc7e64e39a0155eb44a6",
+      "text_sha256": "a74a3711ceee622764395cf73cf48160528ab36fc41dfd3797fe6f1c42686711",
+      "source_wav_relative": "part16_46h/2_wav_24k_sub/zZ9KV9TZ-02-004.wav",
+      "source_manifest_relative": "part16_46h/3_wav_24k_sub_gemini_checked.jsonl",
+      "source_manifest_line": 5867,
+      "ipa_spans": [
+        "/ɔː/"
+      ]
+    },
+    {
+      "slug": "letter-z",
+      "speaker_id": "educs_006",
+      "title": "A letter name and its sound: Z",
+      "tags": [
+        "Letter names",
+        "IPA",
+        "English interaction"
+      ],
+      "note": "An English call-and-response prompt repeats the letter Z, then switches to Chinese to introduce the sound /z/.",
+      "id": "educs_batch1/g8ta3yOo-03-003",
+      "audio_url": "assets/audio/corpus/g8ta3yOo-03-003.wav",
+      "text": "Z, Z, it's your turn, Z, Z, very good! What's the sound of letter Z? 字母 Z 发出的声音是 /z/ /z/。",
+      "duration_seconds": 16.02,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width_bytes": 2,
+      "frames": 384480,
+      "file_size_bytes": 769004,
+      "audio_sha256": "3d9ed51ab4d7068731ee8cb669be6e5f672cba36392894691b67c39577e20bf2",
+      "text_sha256": "53dde34733a18752e0563658488cac0c700fbbe1eef040e381abcebd944f39d4",
+      "source_wav_relative": "part11_100h/2_wav_24k_sub/g8ta3yOo-03-003.wav",
+      "source_manifest_relative": "part11_100h/3_wav_24k_sub_gemini_checked.jsonl",
+      "source_manifest_line": 8327,
+      "ipa_spans": [
+        "/z/"
+      ]
+    },
+    {
+      "slug": "letters-and-phonemes",
+      "speaker_id": "educs_019",
+      "title": "Letters, initial sounds, and a / an",
+      "tags": [
+        "Grammar explanation",
+        "English words",
+        "IPA",
+        "Punctuation"
+      ],
+      "note": "The teacher contrasts written letters R and A with the initial sounds /r/ and /æ/, using rabbit and apple to explain a and an.",
+      "id": "educs_batch1/8ZiIZdFa-00-004",
+      "audio_url": "assets/audio/corpus/8ZiIZdFa-00-004.wav",
+      "text": "Rabbit 前用 a，apple 前用 an，不是因为 R 是辅音字母，A 是元音字母，而是因为 rabbit 的开头是 /r/，是辅音音素；apple 开头是 /æ/，是元音。再看 university，hour。",
+      "duration_seconds": 17.910041666666668,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width_bytes": 2,
+      "frames": 429841,
+      "file_size_bytes": 859726,
+      "audio_sha256": "c8a481abe971a2e70ccc89deacb5aa46494cdbca6765c1c18ebb82da11977929",
+      "text_sha256": "a0714caad581206fe06ff89f3b25ce8379d345248c57214f6194d75033b1c242",
+      "source_wav_relative": "part2_100h/2_wav_24k_sub/8ZiIZdFa-00-004.wav",
+      "source_manifest_relative": "part2_100h/3_wav_24k_sub_gemini_checked.jsonl",
+      "source_manifest_line": 7565,
+      "ipa_spans": [
+        "/r/",
+        "/æ/"
+      ]
+    },
+    {
+      "slug": "letter-c",
+      "speaker_id": "educs_021",
+      "title": "Sound blending and a letter-name correction",
+      "tags": [
+        "Sound blending",
+        "Letter names",
+        "IPA",
+        "Quotation marks"
+      ],
+      "note": "A /bæ/ + /g/ explanation leads to bag, followed by a correction of the letter name C. The quoted forms are retained exactly as annotated.",
+      "id": "educs_batch1/tBhZSvI3-00-014",
+      "audio_url": "assets/audio/corpus/tBhZSvI3-00-014.wav",
+      "text": "/bæ/，然后再加个/g/，bag，bag。OK，下面请看字母C，C。注意哦，不可以读“sei”、“say”，读作C。",
+      "duration_seconds": 16.525,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width_bytes": 2,
+      "frames": 396600,
+      "file_size_bytes": 793244,
+      "audio_sha256": "979d27af59fb84e9d23636d71fc0c51446674dccedaa137af74d4fb4e43a9495",
+      "text_sha256": "64739e5333eafc20dbd325e7bccab744e94ba72c4733006ade919ca9e25c402a",
+      "source_wav_relative": "part14_100h/2_wav_24k_sub/tBhZSvI3-00-014.wav",
+      "source_manifest_relative": "part14_100h/3_wav_24k_sub_gemini_checked.jsonl",
+      "source_manifest_line": 15611,
+      "ipa_spans": [
+        "/bæ/",
+        "/g/"
+      ]
+    },
+    {
+      "slug": "speech-example",
+      "speaker_id": "educs_008",
+      "title": "A sound contrast followed by a quoted sentence",
+      "tags": [
+        "Sound contrast",
+        "Chinese explanation",
+        "IPA",
+        "English dialogue",
+        "Punctuation"
+      ],
+      "note": "The C H explanation contrasts /k/ and /tʃ/ before speech and speak, then gives a Chinese explanation and a complete quoted English sentence.",
+      "id": "educs_batch1/64RvewuQ-03-006",
+      "audio_url": "assets/audio/corpus/64RvewuQ-03-006.wav",
+      "text": "这个C H有时候也会发/k/，对吧？但是这里它不发/k/，它发/tʃ/，对吧，speech。同源词啊，跟speak是同源词，它表示演说、发言的意思。哎，有的时候这个人啊滔滔不绝的，你像美国总统做演讲，呀哒哒哒一直叨叨啊，说一堆，是不是？哎，就这个道理啊。说：“别担心，你的演讲很好。”“Don't worry, your speech was fine.”",
+      "duration_seconds": 25.255,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width_bytes": 2,
+      "frames": 606120,
+      "file_size_bytes": 1212284,
+      "audio_sha256": "de0e736e9abfff80feb9531e1e87e0beeb8c723611c2e4184f7ce065d76deb60",
+      "text_sha256": "728367600a9df29ae692d811b838f761ca7d7b129b2eb4619d95c4b03e6861d7",
+      "source_wav_relative": "part1_100h/2_wav_24k_sub/64RvewuQ-03-006.wav",
+      "source_manifest_relative": "part1_100h/3_wav_24k_sub_gemini_checked.jsonl",
+      "source_manifest_line": 12051,
+      "ipa_spans": [
+        "/k/",
+        "/tʃ/"
+      ]
+    },
+    {
+      "slug": "reduced-vowels",
+      "speaker_id": "educs_004",
+      "title": "Reduced-vowel contrasts in familiar words",
+      "tags": [
+        "Vowel contrast",
+        "English words",
+        "Letter references",
+        "IPA"
+      ],
+      "note": "The examples about and family are written as words, while the pronunciation explanation contrasts /ə/ with /æ/ and /ɪ/.",
+      "id": "educs_batch1/uw8o7BcP-00-006",
+      "audio_url": "assets/audio/corpus/uw8o7BcP-00-006.wav",
+      "text": "例如在单词about里面，字母A的读音是中央元音/ə/，而不是/æ/，在单词family里面，字母I的读音是中央元音/ə/，而不是/ɪ/。",
+      "duration_seconds": 17.67,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width_bytes": 2,
+      "frames": 424080,
+      "file_size_bytes": 848204,
+      "audio_sha256": "b4cbf0da7eb5998246f6c58fbddbd3672c04e936efc6b717853691dcb1eb87c3",
+      "text_sha256": "918f0e9991e8e71743f7c42daeba47813d2b507332f1d0694a117736aae55c40",
+      "source_wav_relative": "part15_100h/2_wav_24k_sub/uw8o7BcP-00-006.wav",
+      "source_manifest_relative": "part15_100h/3_wav_24k_sub_gemini_checked.jsonl",
+      "source_manifest_line": 5585,
+      "ipa_spans": [
+        "/ə/",
+        "/æ/",
+        "/ɪ/"
+      ]
+    }
+  ]
+}
