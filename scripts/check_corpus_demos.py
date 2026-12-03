@@ -69,7 +69,7 @@ def main():
         elif not parsed.scheme and parsed.path:
             assert (root / unquote(parsed.path)).is_file(), href
     for asset in page.assets:
-        assert asset and (root / asset).is_file(), asset
+        assert asset and (root / unquote(urlsplit(asset).path)).is_file(), asset
     source_rows = {}
     if args.source_root:
         for name in {sample['source_manifest_relative'] for sample in samples}:
