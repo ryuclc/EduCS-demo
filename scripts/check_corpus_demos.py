@@ -60,8 +60,8 @@ def main():
     page.feed((root / 'index.html').read_text(encoding='utf-8'))
     assert len(page.ids) == len(set(page.ids)), 'Duplicate HTML IDs'
     samples = data['samples']
-    assert len(samples) == data['recording_count'] == len(page.audios) == len(page.transcripts) == 10
-    assert len({sample['speaker_id'] for sample in samples}) == data['speaker_count'] == 10
+    assert len(samples) == data['recording_count'] == len(page.audios) == len(page.transcripts) == 11
+    assert len({sample['speaker_id'] for sample in samples}) == data['speaker_count'] == len(samples)
     for href in page.hrefs:
         parsed = urlsplit(href)
         if href.startswith('#'):

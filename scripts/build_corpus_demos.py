@@ -53,6 +53,10 @@ SAMPLES = [
          title='Reduced-vowel contrasts in familiar words',
          tags=['Vowel contrast', 'English words', 'Letter references', 'IPA'],
          note='The examples about and family are written as words, while the pronunciation explanation contrasts /ə/ with /æ/ and /ɪ/.'),
+    dict(slug='linking-there-is', stem='PgyQfgb6-02-015', part='part6_100h', speaker_id='educs_011',
+         title='Linking words in “there is”',
+         tags=['Connected speech', 'English sentence', 'IPA'],
+         note='Listen to “There is a book under it”, then to the teacher joining /r/ and /ɪ/ as /rɪ/ across the two words.'),
 ]
 
 
@@ -155,8 +159,8 @@ def main():
             'ipa_spans': list(dict.fromkeys(re.findall(r'/[^/\n]+/', text))),
         })
         originals.append(original)
-    assert len(selected) == len({sample['id'] for sample in selected}) == 10
-    assert len({sample['speaker_id'] for sample in selected}) == 10
+    assert len(selected) == len({sample['id'] for sample in selected}) == len(SAMPLES)
+    assert len({sample['speaker_id'] for sample in selected}) == len(SAMPLES)
     page_path = repo / 'index.html'
     page = page_path.read_text(encoding='utf-8')
     assert page.count(START) == page.count(END) == 1

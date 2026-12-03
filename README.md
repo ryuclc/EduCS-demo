@@ -21,12 +21,12 @@ Then open <http://127.0.0.1:8000> on the same machine. If running on a remote se
 
 ```text
 EduCS-demo/
-├── index.html          # Static content and 10 complete training transcripts
+├── index.html          # Static content and 11 complete training transcripts
 ├── assets/
 │   ├── styles.css      # Responsive desktop / mobile layout
 │   ├── demo.js         # Optional player coordination and playback speed
 │   ├── favicon.svg
-│   ├── audio/corpus/   # 10 unchanged source WAV segments
+│   ├── audio/corpus/   # 11 unchanged source WAV segments
 │   └── data/corpus_samples.json  # Provenance, metadata, transcripts, SHA-256
 ├── scripts/
 │   ├── build_corpus_demos.py
@@ -38,7 +38,7 @@ EduCS-demo/
 
 - Dataset links to `ryuclc/EduCS` on ModelScope.
 - Batch 1 statistics: 306,055 segments, 1,456.6505 hours, 21 speaker labels, and 169 Parquet shards.
-- **10 real corpus recordings from 10 distinct speaker labels**, with the paper's 26.83-second example first.
+- **11 real corpus recordings from 11 distinct speaker labels**, with the paper's 26.83-second example first.
 - Every full transcript is copied from `gemini_checked_text`, including original capitalization, punctuation, spacing, and IPA; colored spans are presentation only.
 - English words and letters, IPA, and punctuation are visually distinguished. The natural code-switching example has no IPA, illustrating the difference between ordinary words and isolated sound demonstrations.
 - No synthesized model outputs or comparison results are fabricated. This update implements the real-corpus listening section only.
@@ -58,6 +58,7 @@ EduCS-demo/
 | `tBhZSvI3-00-014` | `educs_021` | 16.525 | /bæ/ + /g/, bag, letter C, quoted pronunciation corrections |
 | `64RvewuQ-03-006` | `educs_008` | 25.255 | C H, /k/ versus /tʃ/, Chinese explanation, quoted English sentence |
 | `uw8o7BcP-00-006` | `educs_004` | 17.670 | about/family, letter references, /ə/ versus /æ/ and /ɪ/ |
+| `PgyQfgb6-02-015` | `educs_011` | 15.735 | Linking /r/ and /ɪ/ across “there is” in a full sentence |
 
 These are complete **existing source WAV segments** from the prepared dataset, not full original online videos. They are copied byte-for-byte: 24 kHz mono PCM16, with no further trimming, concatenation, gain normalization, resampling, or lossy encoding. The downloadable Parquet release separately uses 48 kHz Opus. Displayed durations are rounded; `corpus_samples.json` records exact frame-based durations.
 

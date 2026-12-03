@@ -4,10 +4,10 @@
   "audio_processing": "Byte-for-byte copies; no additional cutting, concatenation, normalization, resampling, or re-encoding.",
   "transcript_processing": "Verbatim gemini_checked_text; HTML colors change presentation only.",
   "speaker_labels": "Stable labels from the supplied EduCS speaker map; no speaker-disjoint evaluation claim.",
-  "recording_count": 10,
-  "speaker_count": 10,
-  "total_duration_seconds": 179.175,
-  "total_file_bytes": 8600840,
+  "recording_count": 11,
+  "speaker_count": 11,
+  "total_duration_seconds": 194.91,
+  "total_file_bytes": 9356164,
   "samples": [
     {
       "slug": "paper-example",
@@ -301,6 +301,36 @@
         "/ə/",
         "/æ/",
         "/ɪ/"
+      ]
+    },
+    {
+      "slug": "linking-there-is",
+      "speaker_id": "educs_011",
+      "title": "Linking words in “there is”",
+      "tags": [
+        "Connected speech",
+        "English sentence",
+        "IPA"
+      ],
+      "note": "Listen to “There is a book under it”, then to the teacher joining /r/ and /ɪ/ as /rɪ/ across the two words.",
+      "id": "educs_batch1/PgyQfgb6-02-015",
+      "audio_url": "assets/audio/corpus/PgyQfgb6-02-015.wav",
+      "text": "就很快了。这个句子，There is a book under it. 它的音标，there，R E结尾，跟后面的is连读到一块，/r/、/ɪ/、/rɪ/。",
+      "duration_seconds": 15.735,
+      "sample_rate": 24000,
+      "channels": 1,
+      "sample_width_bytes": 2,
+      "frames": 377640,
+      "file_size_bytes": 755324,
+      "audio_sha256": "ba2e9d55b3cc59599ce799f72d37a906caa3c1307bdc150c6c2c43248fa49c2c",
+      "text_sha256": "23f7b670f72582b241ae203f8b93fe68148f085bf988b0bb479ac0388a5fd539",
+      "source_wav_relative": "part6_100h/2_wav_24k_sub/PgyQfgb6-02-015.wav",
+      "source_manifest_relative": "part6_100h/3_wav_24k_sub_gemini_checked.jsonl",
+      "source_manifest_line": 16715,
+      "ipa_spans": [
+        "/r/",
+        "/ɪ/",
+        "/rɪ/"
       ]
     }
   ]
