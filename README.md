@@ -21,15 +21,19 @@ Then open <http://127.0.0.1:8000> on the same machine. If running on a remote se
 
 ```text
 EduCS-demo/
-├── index.html          # Static content and 11 complete training transcripts
+├── index.html          # Corpus recordings and synthesis comparisons
 ├── assets/
 │   ├── styles.css      # Responsive desktop / mobile layout
-│   ├── demo.js         # Optional player coordination and playback speed
+│   ├── demo.js         # Player coordination and corpus playback speed
+│   ├── synthesis.js    # Evaluation set and example controls
+│   ├── synthesis.css
 │   ├── favicon.svg
 │   ├── audio/corpus/   # 11 unchanged source WAV segments
+│   ├── audio/synthesis/ # 267 model outputs and 39 reference WAVs
 │   └── data/corpus_samples.json  # Provenance, metadata, transcripts, SHA-256
 ├── scripts/
 │   ├── build_corpus_demos.py
+│   ├── build_synthesis_demos.py
 │   └── check_corpus_demos.py
 └── README.md
 ```
@@ -41,10 +45,30 @@ EduCS-demo/
 - **11 real corpus recordings from 11 distinct speaker labels**, with the paper's 26.83-second example first.
 - Every full transcript is copied from `gemini_checked_text`, including original capitalization, punctuation, spacing, and IPA; colored spans are presentation only.
 - English words and letters, IPA, and punctuation are visually distinguished. The natural code-switching example has no IPA, illustrating the difference between ordinary words and isolated sound demonstrations.
-- No synthesized model outputs or comparison results are fabricated. This update implements the real-corpus listening section only.
+- The synthesis section compares all available model outputs for each of the 39 selected evaluation texts. Each example includes the conditioning recording and its transcript.
 - Dataset licensing and third-party copyright notice. Dataset access and availability are governed by the ModelScope repository; the page does not imply that all files are already available.
 
-## Selected recordings
+## Synthesis comparisons
+
+| Evaluation set | Selected texts | Model outputs per text |
+| --- | ---: | ---: |
+| EduCS-eval | 14 | 8 |
+| EduCS-eval-IPA | 15 | 5 |
+| SeedTTS-zh | 5 | 8 |
+| SeedTTS-en | 5 | 8 |
+
+The displayed synthesis and reference texts come from the four-column evaluation manifests. Reference WAVs come from the corresponding Seed-TTS `prompt-wavs` path. Players use the original WAV files. With JavaScript disabled, each example still provides its transcripts and direct WAV links.
+
+To rebuild this section from the selected filenames and the original audio, run
+
+```bash
+python3 scripts/build_synthesis_demos.py \
+  --compare-pack /path/to/_compare_pack \
+  --educs-eval /path/to/EduCS-eval \
+  --seed-eval /path/to/seed-tts-eval
+```
+
+## Selected corpus recordings
 
 | Source segment | Speaker label | Duration (s) | What to listen for |
 | --- | --- | ---: | --- |

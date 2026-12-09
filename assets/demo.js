@@ -13,13 +13,14 @@
     });
   }
 
+  let playing;
+  document.addEventListener('play', (event) => {
+    if (!(event.target instanceof HTMLAudioElement)) return;
+    if (playing && playing !== event.target) playing.pause();
+    playing = event.target;
+  }, true);
+
   players.forEach((player) => {
-    // Never autoplay; only pause other samples after the user starts one.
-    player.addEventListener('play', () => {
-      players.forEach((other) => {
-        if (other !== player) other.pause();
-      });
-    });
     const error = player.closest('.corpus-card').querySelector('.audio-error');
     const showError = () => { if (error) error.hidden = false; };
     player.addEventListener('error', showError);
